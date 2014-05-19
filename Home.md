@@ -12,7 +12,7 @@ Here you can find everything you need to know about this mod, including little s
 ***
 * Mini-Bosses
 * [Micro-Bosses](https://github.com/Tyler1555/Mini-Bosses/wiki/Micro-Bosses)
-* [https://github.com/Tyler1555/Mini-Bosses/wiki/Blocks-and-Items](Blocks and Items)
+* [Blocks and Items](https://github.com/Tyler1555/Mini-Bosses/wiki/Blocks-and-Items)
 
 
 
