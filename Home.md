@@ -10,9 +10,10 @@ Here you can find everything you need to know about this mod, including little s
 ## Getting Started Links
 
 ***
-* Mini-Bosses
+* [Mini-Bosses](https://github.com/Tyler1555/Mini-Bosses/wiki/Mini-Bosses)
 * [Micro-Bosses](https://github.com/Tyler1555/Mini-Bosses/wiki/Micro-Bosses)
 * [Blocks and Items](https://github.com/Tyler1555/Mini-Bosses/wiki/Blocks-and-Items)
+* Living Blocks
 
 
 
