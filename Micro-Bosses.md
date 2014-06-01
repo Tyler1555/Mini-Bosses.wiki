@@ -17,3 +17,6 @@ The only Micro-Boss to have it's own unique spawn egg, and the only one that isn
 
 ### Horse Jockeys
 Skeletons have recently decided that walking is not very fun, so they decided to start domesticating the local horses for riding. However food shortages caused the horses to literally turn into walking skeletal horses. The skeletons didn't mind this though, they ride them anyways and since they're both skeletons they look rather stylish doing so. Horse Jockeys are pretty much spider jockeys but without the whole spider part.
+
+### Living Blocks
+Dirt and stone don't really like being broken, so every now and then they'll rebel against you and come to life and fight back. Luckily they aren't very strong or fast so getting rid of them shouldn't be a problem. They drop either stone or dirt depending on whether or not they are, well, stone or dirt.
