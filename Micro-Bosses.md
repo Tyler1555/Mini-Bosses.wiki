@@ -13,7 +13,7 @@ Please note that properties are not necessarily saved. All properties are dynami
 
 ***
 ### The Stealth Creeper
-The only Micro-Boss to have it's own unique spawn egg, and the only one that isn't randomly chosen when it spawns. The Stealth Creeper turns invisible once it finds a target, good like fighting it. Luckily for you though it has only half the health and calories of a normal creeper and drops a golden carrot on death.
+The only Micro-Boss to have it's own unique spawn egg, and the only one that isn't randomly chosen when it spawns. The Stealth Creeper turns invisible once it finds a target, good luck fighting it. Luckily for you though it has only half the health and calories of a normal creeper and drops a golden carrot on death.
 
 ### Horse Jockeys
 Skeletons have recently decided that walking is not very fun, so they decided to start domesticating the local horses for riding. However food shortages caused the horses to literally turn into walking skeletal horses. The skeletons didn't mind this though, they ride them anyways and since they're both skeletons they look rather stylish doing so. Horse Jockeys are pretty much spider jockeys but without the whole spider part.
