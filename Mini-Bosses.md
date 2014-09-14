@@ -42,7 +42,7 @@ Chopping your morning wood since 2014
 |Health | 120 Half Hearts|
 |Attack Damage | Base value is 6.5 Half Hearts, but changes with the time of day|
 |Drops | Generates a structure containing various items|
-|Unique Abilities | Gains special potions depending on the time of day, can be sheared for wood and leaves|
+|Unique Abilities | Gains special potions depending on the time of day, can be sheared for wood and leaves. (v1.2 and up) will teleport behind you on occasion|
 
 ## The Crawler
 
@@ -70,3 +70,16 @@ Eye see you
 |Attack Damage | 4.5 Half Hearts |
 |Drops | Occulus |
 |Unique Abilities | Can blind you when it attacks and can detect you from 20 blocks away|
+
+
+## The Feeder
+
+Me love you long time, me so hungry
+
+|Feeder | Abilities and Attributes|
+|:-----:|:-----------------------:|
+|Health | 150 Half Hearts |
+|Attack Damage | Minecraft Default |
+|Drops | Feeder Teeth|
+|Unique Abilities | Heals itself from attacking you| 
+
