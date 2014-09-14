@@ -20,7 +20,9 @@ Dark Iron armor provides various buffs and debuffs depending on the time of day.
 |Leggings| Speed Boost|
 |Boots| Jump Boost|
 
-# Block
+# Blocks
 
 ***
-This mod adds just one block, a slime block(Which will still be including in the 1.8 update on onward, I might change the crafting recipe though). The slime block is what the Dark Iron Armor is resting on in the picture above. It works as a fertilizer for crops. It can only accept certain kinds though, so just try to plant and if it works, that plant will have a quicker growth rate.
+First, we have the slime block(Which will still be including in the 1.8 update on onward, I might change the crafting recipe though). The slime block is what the Dark Iron Armor is resting on in the picture above. It works as a fertilizer for crops. It can only accept certain kinds though, so just try to plant and if it works, that plant will have a quicker growth rate.
+
+Up next, we have cryptstone, which covers the loot chest inside of crypts. Make sure you clear out all of the crypt stone before you open up the chest or else you many find yourself overwhelmed.
