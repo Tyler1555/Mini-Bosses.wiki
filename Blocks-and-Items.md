@@ -20,6 +20,18 @@ Dark Iron armor provides various buffs and debuffs depending on the time of day.
 |Leggings| Speed Boost|
 |Boots| Jump Boost|
 
+### The Forseer's Gem
+
+The Forseer's Gem has a few unique properties. First, while it is in your inventory, it will give you a 35% chance to dodge an enemies attack. No buttons or anything is required on your part, just keeping the gem on you will do. However, due to it's interdimensional properties, once it's holder dies, it will only survive on the ground for 3 seconds before spawning. It can also be used to activate a beacon.
+
+### Eye of Medusa
+
+They eye of medusa is a simple use and forget weapon. Simply left click and entity with it and they get turned into to a block of stone. Ta da!(Unless they are a wither, player, or the ender dragon)
+
+### Heart of the Savior
+
+This item can be put in your chest armor slot to provide you with regeneration, or be left in your regular inventory and give you a "extra life" when you die(Basically instantly respawn where you died however you items will still be dropped).
+
 # Blocks
 
 ***
