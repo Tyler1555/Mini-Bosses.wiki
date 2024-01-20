@@ -74,8 +74,6 @@ Eye see you
 
 ## The Feeder
 
-Me love you long time, me so hungry
-
 |Feeder | Abilities and Attributes|
 |:-----:|:-----------------------:|
 |Health | 150 Half Hearts |
